@@ -31,12 +31,12 @@ skills/anti-slop-design/
 
 **Claude Code** (all projects):
 ```bash
-git clone https://github.com/rahulworks/anti-slop-design-skill.git
+git clone https://github.com/rahulchauhandesign/anti-slop-design-skill.git
 cp -r anti-slop-design-skill/skills/anti-slop-design ~/.claude/skills/
 ```
 Or with the skills CLI:
 ```bash
-npx skills add rahulworks/anti-slop-design-skill
+npx skills add rahulchauhandesign/anti-slop-design-skill
 ```
 
 **Claude.ai / Claude desktop:** download the zip from https://rahulworks.com/skills/anti-slop-design/ and upload it in Settings → Capabilities → Skills.
